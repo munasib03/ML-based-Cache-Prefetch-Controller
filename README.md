@@ -1,5 +1,7 @@
 # ML-Based Adaptive Prefetch Controller in gem5
 
+A Reinforcement Learning based Cache Prefetch Controller
+
 This repository contains the implementation and evaluation of an **online machine-learning–based adaptive prefetch controller** integrated into the gem5 simulator. The controller uses a **contextual multi-armed bandit (Q-learning)** formulation to dynamically select among multiple hardware prefetching strategies at runtime, aiming to provide robust performance across diverse workloads and cache configurations.
 
 The project was developed as part of a graduate-level computer architecture course and is intended for research and educational use.
